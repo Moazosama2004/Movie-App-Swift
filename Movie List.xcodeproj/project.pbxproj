@@ -7,15 +7,43 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		415CD21F2F94EA1600034BEF /* MovieTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 415CD21E2F94EA1600034BEF /* MovieTableViewCell.swift */; };
+		4167BE0D2F9A38CA009E39F5 /* FavouriteCollectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4167BE0C2F9A38CA009E39F5 /* FavouriteCollectionViewController.swift */; };
+		4167BE0F2F9A38E9009E39F5 /* FavouriteCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4167BE0E2F9A38E9009E39F5 /* FavouriteCollectionViewCell.swift */; };
+		4167BE112F9A3B6A009E39F5 /* FavouriteMovie.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4167BE102F9A3B6A009E39F5 /* FavouriteMovie.swift */; };
+		4167BE132F9A3B9E009E39F5 /* SQLiteManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4167BE122F9A3B9E009E39F5 /* SQLiteManager.swift */; };
+		4167BE152F9A3BDB009E39F5 /* ImageHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4167BE142F9A3BDB009E39F5 /* ImageHelper.swift */; };
+		4167BE1B2F9A3EB0009E39F5 /* Floaty in Frameworks */ = {isa = PBXBuildFile; productRef = 4167BE1A2F9A3EB0009E39F5 /* Floaty */; };
+		417478CE2F98E01B00D98A67 /* ApiResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417478CD2F98E01B00D98A67 /* ApiResponse.swift */; };
+		417478D02F98E37F00D98A67 /* error.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417478CF2F98E37F00D98A67 /* error.swift */; };
+		417478D32F98EBE000D98A67 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 417478D22F98EBE000D98A67 /* Kingfisher */; };
 		417D73682F938CF400363448 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417D73672F938CF400363448 /* AppDelegate.swift */; };
 		417D736A2F938CF400363448 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417D73692F938CF400363448 /* SceneDelegate.swift */; };
 		417D736C2F938CF400363448 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417D736B2F938CF400363448 /* ViewController.swift */; };
 		417D736F2F938CF400363448 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 417D736D2F938CF400363448 /* Main.storyboard */; };
 		417D73712F938CFE00363448 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 417D73702F938CFE00363448 /* Assets.xcassets */; };
 		417D73742F938CFE00363448 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 417D73722F938CFE00363448 /* LaunchScreen.storyboard */; };
+		417D737C2F938D1600363448 /* Movie.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417D737B2F938D1600363448 /* Movie.swift */; };
+		417D73802F938E7200363448 /* MovieTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417D737F2F938E7200363448 /* MovieTableViewController.swift */; };
+		417D73822F93916200363448 /* DetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417D73812F93916200363448 /* DetailsViewController.swift */; };
+		417D73842F93976C00363448 /* AddViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417D73832F93976C00363448 /* AddViewController.swift */; };
+		417D73862F939DC100363448 /* CRUDProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417D73852F939DC100363448 /* CRUDProtocol.swift */; };
+		4199DD122F97AD7A00DDEB24 /* MovieManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4199DD112F97AD7A00DDEB24 /* MovieManager.swift */; };
+		41A17D262F97949E009B0AAC /* FirstOnBoardingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41A17D252F97949E009B0AAC /* FirstOnBoardingViewController.swift */; };
+		41A17D282F9794B7009B0AAC /* SecondOnBoardingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41A17D272F9794B7009B0AAC /* SecondOnBoardingViewController.swift */; };
+		41A17D2A2F9795C8009B0AAC /* MyPageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41A17D292F9795C8009B0AAC /* MyPageViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		415CD21E2F94EA1600034BEF /* MovieTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieTableViewCell.swift; sourceTree = "<group>"; };
+		4167BE0C2F9A38CA009E39F5 /* FavouriteCollectionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavouriteCollectionViewController.swift; sourceTree = "<group>"; };
+		4167BE0E2F9A38E9009E39F5 /* FavouriteCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavouriteCollectionViewCell.swift; sourceTree = "<group>"; };
+		4167BE102F9A3B6A009E39F5 /* FavouriteMovie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavouriteMovie.swift; sourceTree = "<group>"; };
+		4167BE122F9A3B9E009E39F5 /* SQLiteManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SQLiteManager.swift; sourceTree = "<group>"; };
+		4167BE142F9A3BDB009E39F5 /* ImageHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageHelper.swift; sourceTree = "<group>"; };
+		417478CA2F98DEE200D98A67 /* PLAN.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = PLAN.md; sourceTree = "<group>"; };
+		417478CD2F98E01B00D98A67 /* ApiResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiResponse.swift; sourceTree = "<group>"; };
+		417478CF2F98E37F00D98A67 /* error.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = error.swift; sourceTree = "<group>"; };
 		417D73642F938CF400363448 /* Movie List.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Movie List.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		417D73672F938CF400363448 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		417D73692F938CF400363448 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -23,7 +51,16 @@
 		417D736E2F938CF400363448 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		417D73702F938CFE00363448 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		417D73732F938CFE00363448 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		417D73752F938CFE00363448 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		417D73752F938CFE00363448 /* info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = info.plist; sourceTree = "<group>"; };
+		417D737B2F938D1600363448 /* Movie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Movie.swift; sourceTree = "<group>"; };
+		417D737F2F938E7200363448 /* MovieTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieTableViewController.swift; sourceTree = "<group>"; };
+		417D73812F93916200363448 /* DetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailsViewController.swift; sourceTree = "<group>"; };
+		417D73832F93976C00363448 /* AddViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddViewController.swift; sourceTree = "<group>"; };
+		417D73852F939DC100363448 /* CRUDProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CRUDProtocol.swift; sourceTree = "<group>"; };
+		4199DD112F97AD7A00DDEB24 /* MovieManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieManager.swift; sourceTree = "<group>"; };
+		41A17D252F97949E009B0AAC /* FirstOnBoardingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstOnBoardingViewController.swift; sourceTree = "<group>"; };
+		41A17D272F9794B7009B0AAC /* SecondOnBoardingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondOnBoardingViewController.swift; sourceTree = "<group>"; };
+		41A17D292F9795C8009B0AAC /* MyPageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPageViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -31,12 +68,42 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				417478D32F98EBE000D98A67 /* Kingfisher in Frameworks */,
+				4167BE1B2F9A3EB0009E39F5 /* Floaty in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		4167BE162F9A3BE0009E39F5 /* helper */ = {
+			isa = PBXGroup;
+			children = (
+				4167BE122F9A3B9E009E39F5 /* SQLiteManager.swift */,
+				4167BE142F9A3BDB009E39F5 /* ImageHelper.swift */,
+			);
+			path = helper;
+			sourceTree = "<group>";
+		};
+		417478CB2F98DFF900D98A67 /* data */ = {
+			isa = PBXGroup;
+			children = (
+				417478CC2F98E00200D98A67 /* model */,
+			);
+			path = data;
+			sourceTree = "<group>";
+		};
+		417478CC2F98E00200D98A67 /* model */ = {
+			isa = PBXGroup;
+			children = (
+				417D737B2F938D1600363448 /* Movie.swift */,
+				417478CD2F98E01B00D98A67 /* ApiResponse.swift */,
+				417478CF2F98E37F00D98A67 /* error.swift */,
+				4167BE102F9A3B6A009E39F5 /* FavouriteMovie.swift */,
+			);
+			path = model;
+			sourceTree = "<group>";
+		};
 		417D735B2F938CF400363448 = {
 			isa = PBXGroup;
 			children = (
@@ -56,13 +123,27 @@
 		417D73662F938CF400363448 /* Movie List */ = {
 			isa = PBXGroup;
 			children = (
+				417478CB2F98DFF900D98A67 /* data */,
 				417D73672F938CF400363448 /* AppDelegate.swift */,
 				417D73692F938CF400363448 /* SceneDelegate.swift */,
 				417D736B2F938CF400363448 /* ViewController.swift */,
 				417D736D2F938CF400363448 /* Main.storyboard */,
 				417D73702F938CFE00363448 /* Assets.xcassets */,
 				417D73722F938CFE00363448 /* LaunchScreen.storyboard */,
-				417D73752F938CFE00363448 /* Info.plist */,
+				417D73752F938CFE00363448 /* info.plist */,
+				417D737F2F938E7200363448 /* MovieTableViewController.swift */,
+				417D73812F93916200363448 /* DetailsViewController.swift */,
+				417D73832F93976C00363448 /* AddViewController.swift */,
+				417D73852F939DC100363448 /* CRUDProtocol.swift */,
+				415CD21E2F94EA1600034BEF /* MovieTableViewCell.swift */,
+				41A17D252F97949E009B0AAC /* FirstOnBoardingViewController.swift */,
+				41A17D272F9794B7009B0AAC /* SecondOnBoardingViewController.swift */,
+				41A17D292F9795C8009B0AAC /* MyPageViewController.swift */,
+				4199DD112F97AD7A00DDEB24 /* MovieManager.swift */,
+				417478CA2F98DEE200D98A67 /* PLAN.md */,
+				4167BE0C2F9A38CA009E39F5 /* FavouriteCollectionViewController.swift */,
+				4167BE0E2F9A38E9009E39F5 /* FavouriteCollectionViewCell.swift */,
+				4167BE162F9A3BE0009E39F5 /* helper */,
 			);
 			path = "Movie List";
 			sourceTree = "<group>";
@@ -83,6 +164,10 @@
 			dependencies = (
 			);
 			name = "Movie List";
+			packageProductDependencies = (
+				417478D22F98EBE000D98A67 /* Kingfisher */,
+				4167BE1A2F9A3EB0009E39F5 /* Floaty */,
+			);
 			productName = "Movie List";
 			productReference = 417D73642F938CF400363448 /* Movie List.app */;
 			productType = "com.apple.product-type.application";
@@ -111,6 +196,10 @@
 				Base,
 			);
 			mainGroup = 417D735B2F938CF400363448;
+			packageReferences = (
+				417478D12F98EBE000D98A67 /* XCRemoteSwiftPackageReference "kingfisher" */,
+				4167BE192F9A3EB0009E39F5 /* XCRemoteSwiftPackageReference "Floaty" */,
+			);
 			productRefGroup = 417D73652F938CF400363448 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -138,9 +227,26 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				417D73802F938E7200363448 /* MovieTableViewController.swift in Sources */,
 				417D736C2F938CF400363448 /* ViewController.swift in Sources */,
+				4167BE0D2F9A38CA009E39F5 /* FavouriteCollectionViewController.swift in Sources */,
+				415CD21F2F94EA1600034BEF /* MovieTableViewCell.swift in Sources */,
+				417478CE2F98E01B00D98A67 /* ApiResponse.swift in Sources */,
+				41A17D282F9794B7009B0AAC /* SecondOnBoardingViewController.swift in Sources */,
+				417D73842F93976C00363448 /* AddViewController.swift in Sources */,
+				41A17D262F97949E009B0AAC /* FirstOnBoardingViewController.swift in Sources */,
+				417478D02F98E37F00D98A67 /* error.swift in Sources */,
 				417D73682F938CF400363448 /* AppDelegate.swift in Sources */,
+				41A17D2A2F9795C8009B0AAC /* MyPageViewController.swift in Sources */,
+				4167BE152F9A3BDB009E39F5 /* ImageHelper.swift in Sources */,
+				4199DD122F97AD7A00DDEB24 /* MovieManager.swift in Sources */,
+				4167BE132F9A3B9E009E39F5 /* SQLiteManager.swift in Sources */,
+				417D737C2F938D1600363448 /* Movie.swift in Sources */,
+				417D73862F939DC100363448 /* CRUDProtocol.swift in Sources */,
 				417D736A2F938CF400363448 /* SceneDelegate.swift in Sources */,
+				417D73822F93916200363448 /* DetailsViewController.swift in Sources */,
+				4167BE112F9A3B6A009E39F5 /* FavouriteMovie.swift in Sources */,
+				4167BE0F2F9A38E9009E39F5 /* FavouriteCollectionViewCell.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -358,6 +464,39 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4167BE192F9A3EB0009E39F5 /* XCRemoteSwiftPackageReference "Floaty" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kciter/Floaty.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+		417478D12F98EBE000D98A67 /* XCRemoteSwiftPackageReference "kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/kingfisher";
+			requirement = {
+				kind = versionRange;
+				maximumVersion = 7.5.0;
+				minimumVersion = 7.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4167BE1A2F9A3EB0009E39F5 /* Floaty */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4167BE192F9A3EB0009E39F5 /* XCRemoteSwiftPackageReference "Floaty" */;
+			productName = Floaty;
+		};
+		417478D22F98EBE000D98A67 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 417478D12F98EBE000D98A67 /* XCRemoteSwiftPackageReference "kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 417D735C2F938CF400363448 /* Project object */;
 }
