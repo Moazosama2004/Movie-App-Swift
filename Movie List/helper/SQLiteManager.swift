@@ -70,6 +70,7 @@ class SQLiteManager {
                 print("Favourite inserted")
             } else {
                 print("Failed to insert favourite")
+                
             }
         }
         
